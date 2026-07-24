@@ -1,0 +1,65 @@
+DRIVING LICENSE APPLICATION PROCEDURE - INDIA
+
+Overview:
+A driving license is an official document issued by the Regional Transport Office (RTO) authorizing the holder to operate motor vehicles on public roads.
+
+Types of Driving Licenses:
+- Learner's License (LL): Temporary license for learning to drive.
+- Permanent Driving License (DL): Issued after passing the driving test.
+- International Driving Permit (IDP): For driving abroad.
+
+Vehicle Categories:
+- LMV (Light Motor Vehicle): Cars, jeeps, taxis.
+- MCWG (Motorcycle With Gear): Motorcycles above 50cc.
+- MCWOG (Motorcycle Without Gear): Scooters, mopeds.
+- HMV (Heavy Motor Vehicle): Trucks, buses.
+- Transport Vehicle: Commercial vehicles.
+
+Eligibility:
+- Minimum age: 18 years for LMV and motorcycles with gear.
+- Minimum age: 16 years for motorcycles without gear (with parental consent).
+- Minimum age: 20 years for commercial/transport vehicles.
+- Must be medically fit.
+- Must not have a suspended or revoked license.
+
+Required Documents for Learner's License:
+1. Proof of Age: Birth certificate, school certificate, Aadhaar, or PAN card.
+2. Proof of Address: Aadhaar card, utility bill, or bank statement.
+3. Proof of Identity: Aadhaar card, Voter ID, or PAN card.
+4. Passport-size photographs (2 copies).
+5. Medical certificate (Form 1A) for commercial vehicles.
+
+Application Process for Learner's License:
+1. Visit the Sarathi portal: https://sarathi.parivahan.gov.in
+2. Select your state and RTO.
+3. Fill the application form (Form 2).
+4. Upload required documents.
+5. Pay the fee online.
+6. Schedule a slot for the learner's license test.
+7. Appear for the computer-based test at the RTO.
+8. Learner's license issued immediately upon passing.
+
+Application Process for Permanent License:
+1. Hold a learner's license for at least 30 days.
+2. Apply online on the Sarathi portal.
+3. Schedule a driving test appointment.
+4. Appear for the driving test at the RTO with the vehicle.
+5. Permanent license issued within 7 days of passing the test.
+
+Fees (Approximate):
+- Learner's License: ₹150 per vehicle class
+- Permanent License: ₹200 per vehicle class
+- International Driving Permit: ₹1,000
+
+Processing Time:
+- Learner's License: Same day (after passing test)
+- Permanent License: 7-30 working days
+
+Renewal:
+- Driving license is valid for 20 years or until age 50, whichever is earlier.
+- After age 50, renewal required every 5 years.
+- Apply for renewal 1 year before expiry.
+
+Contact:
+- Sarathi Portal: https://sarathi.parivahan.gov.in
+- Helpline: 0120-2459169

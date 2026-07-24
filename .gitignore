@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+database/*.db
+outputs/*.pdf
+uploads/*
+vectorstore/*
+logs/

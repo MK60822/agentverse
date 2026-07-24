@@ -1,0 +1,133 @@
+PENSION APPLICATION PROCEDURE - INDIA
+
+Overview:
+India has multiple pension schemes for different categories of citizens including government employees, private sector workers, and senior citizens.
+
+Major Pension Schemes:
+1. Employees' Pension Scheme (EPS-95): For EPFO members.
+2. National Pension System (NPS): For government and private sector employees.
+3. Pradhan Mantri Vaya Vandana Yojana (PMVVY): For senior citizens above 60.
+4. Indira Gandhi National Old Age Pension Scheme (IGNOAPS): For BPL citizens above 60.
+5. Atal Pension Yojana (APY): For unorganized sector workers aged 18-40.
+
+Eligibility for Old Age Pension (IGNOAPS):
+- Age: 60 years or above.
+- Must belong to a Below Poverty Line (BPL) household.
+- Must be an Indian citizen.
+
+Required Documents:
+1. Identity proof (Aadhaar card).
+2. Age proof (birth certificate, school certificate, or Aadhaar).
+3. Address proof.
+4. BPL card or income certificate.
+5. Bank account details (Aadhaar-linked preferred).
+6. Employment proof (for EPS/NPS).
+7. Photograph.
+
+Application Process for IGNOAPS:
+1. Apply at the nearest gram panchayat, block office, or district social welfare office.
+2. Fill the application form.
+3. Submit documents.
+4. Verification by local authorities.
+5. Pension credited monthly to bank account via Direct Benefit Transfer (DBT).
+
+Application Process for NPS:
+1. Open an NPS account at a Point of Presence (PoP) bank or online at https://enps.nsdl.com
+2. Submit KYC documents.
+3. Make initial contribution (minimum ₹500).
+4. PRAN (Permanent Retirement Account Number) issued.
+
+---
+
+PROPERTY REGISTRATION PROCEDURE - INDIA
+
+Overview:
+Property registration is the legal process of recording the transfer of property ownership with the Sub-Registrar's office under the Registration Act, 1908.
+
+Eligibility:
+- Both buyer and seller must be adults (18+).
+- Property must have a clear title.
+
+Required Documents:
+1. Original title deed / sale deed.
+2. Encumbrance certificate (EC) for the past 15-30 years.
+3. Property tax receipts.
+4. Identity proof of buyer and seller (Aadhaar, PAN).
+5. Address proof of buyer and seller.
+6. No Objection Certificate (NOC) from housing society (if applicable).
+7. Khata certificate (in Karnataka and some states).
+8. Two witnesses with identity proof.
+
+Application Process:
+1. Prepare the sale deed with the help of a lawyer or document writer.
+2. Calculate stamp duty (varies by state, typically 5-7% of property value).
+3. Pay stamp duty online or at authorized banks.
+4. Book an appointment at the Sub-Registrar's office.
+5. Both buyer and seller appear at the Sub-Registrar's office with original documents.
+6. Biometric verification of buyer, seller, and witnesses.
+7. Registration completed and registered document returned.
+
+Stamp Duty (Approximate by State):
+- Maharashtra: 5-6%
+- Karnataka: 5%
+- Tamil Nadu: 7%
+- Delhi: 4-6%
+- Uttar Pradesh: 7%
+
+Registration Fee: 1% of property value (capped at ₹30,000 in most states).
+
+Processing Time: Same day to 3 working days.
+
+---
+
+GOVERNMENT SCHEMES - INDIA
+
+Overview:
+The Government of India runs numerous welfare schemes for citizens across different categories.
+
+Major Schemes:
+
+1. PM Kisan Samman Nidhi:
+   - For: Small and marginal farmers.
+   - Benefit: ₹6,000 per year in 3 installments.
+   - Apply at: https://pmkisan.gov.in
+
+2. Pradhan Mantri Awas Yojana (PMAY):
+   - For: Economically weaker sections and low-income groups.
+   - Benefit: Subsidy on home loans.
+   - Apply at: https://pmaymis.gov.in
+
+3. Ayushman Bharat (PM-JAY):
+   - For: BPL families.
+   - Benefit: Health insurance up to ₹5 lakh per year.
+   - Apply at: https://pmjay.gov.in
+
+4. PM Ujjwala Yojana:
+   - For: BPL women.
+   - Benefit: Free LPG connection.
+   - Apply at nearest LPG distributor.
+
+5. Sukanya Samriddhi Yojana:
+   - For: Girl child below 10 years.
+   - Benefit: High-interest savings scheme.
+   - Apply at post offices and authorized banks.
+
+Common Eligibility Criteria:
+- Indian citizenship.
+- Aadhaar card.
+- Aadhaar-linked bank account.
+- Income below the scheme threshold.
+
+Common Required Documents:
+1. Aadhaar card.
+2. Bank account details.
+3. Income certificate or BPL card.
+4. Caste certificate (for reserved category schemes).
+5. Residence proof.
+
+Application Process:
+1. Identify the relevant scheme on https://india.gov.in/spotlight/government-schemes
+2. Visit the official scheme portal or nearest Common Service Centre (CSC).
+3. Fill the application form.
+4. Submit documents.
+5. Benefits credited via Direct Benefit Transfer (DBT).
